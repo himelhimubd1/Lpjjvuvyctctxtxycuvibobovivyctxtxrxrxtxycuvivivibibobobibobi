@@ -11,9 +11,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed6cbc6d1dd568da22abe5ab4bb705b6:9719c35de9d4de1ae60044ffc8e04b92
+#KODIPROP:inputstream.adaptive.license_key=5529556916ecaacca4fc0be87c6fb2e6:8426e4dba52832a2ef3072e8ec743f37
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szdmrzmnsk/out/v1/839c052919d44bcc967d19d0944b3274/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nb14sjgwkq/out/v1/b20e9c4b2b3f4f13a89fdb1df6f1a87a/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://img.willow.tv/apps/wlw-nw-lgo.png" group-title="Willow Cricket",WBBL Women Big Bash League - WILLOW HD
 #KODIPROP:inputstream=inputstream.adaptive
